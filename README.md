@@ -10,7 +10,7 @@ Last updated 2026-12-22
 
 ### What the app uses
 
-Thumb Reel is a storyboard and animatic sketch pad. It saves your boards, drawings, notes and hold times on your iPhone or iPad. If you add a soundtrack, it keeps a copy of the file you picked inside that board. It reads no other files.
+Thumb Reel is a storyboard and animatic sketch pad. It saves your boards, drawings, notes and hold times on your iPhone or iPad, and remembers your board color and drawing settings. If you add a soundtrack, it keeps a copy of the file you picked inside that board. It reads no other files.
 
 If you choose a photo to draw over, the system photo picker gives Thumb Reel only that photo, and no permission to your library is asked. The app keeps a smaller copy inside the board, without the location and other details stored in the original. It is left out of videos and pictures unless you switch it on. A board backup includes it.
 
@@ -26,9 +26,11 @@ Videos, frame pictures, PDF sheets, frame lists and board backups are made on yo
 
 Apple handles the one-time Full Access purchase and restores. The app asks Apple whether the purchase is active and does not receive your payment details. It may ask Apple to show its rating request after you have made some exports; the count for that stays on your device.
 
+So that your purchase still counts when Apple’s service does not answer, the app keeps a note of the last purchase Apple confirmed in this device’s keychain: its number and date, and whether it came through your family. The note stays on this device, even after you remove the app, and is deleted when Apple reports a refund.
+
 ### Keeping and deleting data
 
-Your work stays until you delete it. You can delete one board from the Boards tab, or every board with Delete all saved data in About &amp; Privacy. A removed frame stays with its board so you can bring it back, and goes when the board is deleted. If a saved file is damaged, the app keeps the damaged copy with the board instead of writing over it. Deleting the app removes what it stored on the device.
+Your work stays until you delete it. You can delete one board from the Boards tab, or every board with Delete all saved data in About &amp; Privacy. A removed frame stays with its board so you can bring it back, and goes when the board is deleted. If a saved file is damaged, the app keeps the damaged copy with the board instead of writing over it. Your board color and drawing settings stay until you delete the app. Deleting the app removes what it stored on the device, except the purchase note described above.
 
 Your boards can be included in your own device backup, such as iCloud Backup or a backup to a computer, under Apple’s settings and terms. Deleting a board does not change older backups or files you already exported. Temporary export copies are cleared when you close the export screen or next open the app.
 
